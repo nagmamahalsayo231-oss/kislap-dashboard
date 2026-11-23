@@ -1,0 +1,1 @@
+observation_id,observation_datetime,station_id,station_name,province,municipality,latitude,longitude,temperature_c,relative_humidity_percent,rainfall_mm,wind_speed_kph,wind_direction,heat_index_c,weather_condition,source_name,source_url,retrieval_timestamp,verification_status,is_sample_record

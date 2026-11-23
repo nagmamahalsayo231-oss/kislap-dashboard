@@ -1,0 +1,365 @@
+<USER_REQUEST>
+
+
+Project: KISLAP — Knowledge-Based Integrated System for Luzon Electricity Supply-Demand Monitoring and Power Shortage Alerts
+
+Geographic scope: LUZON ONLY:
+- NCR
+- CAR
+- Region I
+- Region II
+- Region III
+- Region IV-A
+- Region IV-B (MIMAROPA)
+- Region V
+
+Strictly exclude Visayas and Mindanao.
+
+Continue working inside the existing KISLAP project folder. Do not create a separate project. Preserve all existing datasets, source files, analytical engines, dashboard pages, and documentation unless a modification is necessary.
+
+## MAIN OBJECTIVE
+
+Enhance KISLAP by integrating external factors that influence electricity demand, electricity supply availability, and the risk of possible power interruptions.
+
+The system must analyze the relationship between:
+1. Electricity demand.
+2. Available electricity supply.
+3. Temperature and heat conditions.
+4. Weather disturbances.
+5. Generation company supply limitations.
+6. Power plant outages and derating.
+7. Transmission constraints.
+8. Operating reserves and supply-demand margins.
+
+The goal is to improve KISLAP's ability to forecast electricity demand and supply and estimate the risk of possible electricity shortages and interruptions.
+
+## PHASE 1 — AUDIT EXISTING PROJECT
+
+Before coding:
+
+1. Inspect all existing files and modules.
+2. Review Pages 1–9 of app.py.
+3. Review:
+   - src/demand_forecasting.py
+   - src/supply_forecasting.py
+   - src/supply_demand.py
+   - src/alert_engine.py
+   - src/interruption_analytics.py
+   - src/interruption_forecasting.py
+4. Inspect all available historical datasets.
+5. Identify existing external-factor data and missing datasets.
+6. Check whether dashboard startup and run_dashboard.py work correctly.
+
+Do not duplicate existing functions or create redundant modules.
+
+Create EXTERNAL_FACTORS_DATA_AUDIT.md documenting findings before implementation.
+
+## PHASE 2 — EXTERNAL FACTOR DATA ACQUISITION
+
+Identify and evaluate credible data sources for:
+
+A. Temperature and heat:
+- Historical daily and hourly temperature.
+- Maximum and minimum temperature.
+- Heat index, if available.
+- Humidity, if available.
+
+B. Weather:
+- Rainfall.
+- Typhoon and tropical cyclone information.
+- Severe weather warnings.
+- Flooding and extreme weather indicators, where reliable data exists.
+
+C. Generation company and plant supply limitations:
+- Generation company name.
+- Power plant name and location.
+- Installed capacity (MW).
+- Dependable capacity (MW).
+- Available capacity (MW).
+- Actual generation (MW or MWh).
+- Planned outages.
+- Forced/unplanned outages.
+- Derated capacity.
+- Outage start and end times.
+- Fuel or resource limitations, if reported.
+- Source and reporting timestamp.
+
+D. Transmission constraints:
+- Transmission line outages.
+- Transmission capacity restrictions.
+- Grid constraints and reported operational limitations.
+- Available transfer capacity, if published.
+
+Investigate official sources, including:
+- PAGASA
+- NGCP
+- DOE
+- ERC
+- IEMOP
+- Generation company publications and disclosures
+- Other credible government or industry sources
+
+Use only verifiable sources. Record the exact source, coverage, units, frequency, and limitations.
+
+Do not claim that a dataset is available or downloadable unless verified.
+
+Do not fabricate missing values or historical observations.
+
+Create an external-factor dataset only when actual source records are available.
+
+Suggested standardized fields:
+
+DateTime, Temperature_C, Heat_Index_C, Humidity_Percent, Rainfall_mm, Weather_Condition, Province, Power_Plant, Generation_Company, Installed_Capacity_MW, Dependable_Capacity_MW, Available_Capacity_MW, Actual_Generation_MW, Planned_Outage_MW, Forced_Outage_MW, Derated_Capacity_MW, Transmission_Constraint_MW, Source, Verification_Status.
+
+Do not force unrelated data into one table if different datasets require different time resolutions or geographic levels.
+
+## PHASE 3 — DEMAND AND HEAT ANALYTICS
+
+Enhance the existing demand forecasting engine.
+
+Analyze:
+- Relationship between temperature and electricity demand.
+- Relationship between heat index and electricity demand.
+- Peak demand during hot days.
+- Seasonal and monthly demand changes.
+- Demand patterns during extreme weather.
+
+Test whether temperature and heat index actually improve forecasting performance.
+
+Use appropriate time-aligned historical observations.
+
+Compare models with and without external weather variables.
+
+Use chronological train/test splits and prevent data leakage.
+
+Evaluate using MAE, RMSE, and MAPE where appropriate.
+
+Do not claim that heat causes increased demand solely because two variables are correlated.
+
+## PHASE 4 — GENERATION COMPANY SUPPLY CONSTRAINT ANALYTICS
+
+Create or enhance a module:
+
+src/supply_constraints.py
+
+Analyze:
+- Generation company capacity limitations.
+- Power plant availability.
+- Planned and forced outages.
+- Derated generation capacity.
+- Available versus dependable capacity.
+- Changes in available generation.
+- Aggregate supply constraints affecting Luzon.
+- Plant-level and company-level contributions to unavailable capacity.
+
+Distinguish:
+- Installed capacity
+- Dependable capacity
+- Available capacity
+- Actual generation
+- Energy delivery
+
+Never substitute one measurement for another.
+
+Do not assume all installed capacity is available for dispatch.
+
+Do not assign unavailable generation to a company unless supported by source records.
+
+Keep MIMAROPA off-grid generation separate from the interconnected Luzon Grid.
+
+## PHASE 5 — INTEGRATED SUPPLY AND DEMAND FORECASTING
+
+Integrate the existing demand and supply forecasting engines with the new external factors.
+
+For each forecasting horizon, where data supports it, calculate:
+
+- Forecasted electricity demand (MW).
+- Forecasted available supply (MW).
+- Operating reserve (MW).
+- Reserve margin (%).
+- Potential supply deficit (MW).
+- Supply adequacy classification.
+
+Analyze optimistic, moderate, and stressed supply scenarios.
+
+Account for plant outages, derating, company supply limitations, and weather-related constraints only when supported by data or explicitly labeled scenario assumptions.
+
+Do not treat annual dependable capacity as real-time available supply.
+
+Do not treat weekly supply outlooks as hourly actual dispatch records.
+
+## PHASE 6 — EVIDENCE-BASED INTERRUPTION RISK
+
+Review src/interruption_forecasting.py.
+
+IMPORTANT CORRECTION:
+
+The existing reserve-based Grid Vulnerability Score is a heuristic risk indicator. It must NOT be presented as a statistically validated probability of an actual power interruption.
+
+Create two separate analytical outputs:
+
+A. SUPPLY SHORTAGE RISK
+
+Estimate the risk of demand exceeding available supply based on forecast distributions, reserve adequacy, and supply scenarios.
+
+B. POWER INTERRUPTION PROBABILITY
+
+Train and validate a probabilistic model only if sufficient verified historical interruption events and appropriately time-aligned predictor data are available.
+
+Potential predictors:
+- Forecasted demand.
+- Available supply.
+- Operating reserve.
+- Temperature.
+- Heat index.
+- Weather disturbances.
+- Generation company outages.
+- Plant derating.
+- Transmission constraints.
+- Historical interruption frequency.
+- Other verified operational factors.
+
+Use chronological validation.
+
+Evaluate:
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+- ROC-AUC where appropriate.
+- Brier score.
+- Probability calibration.
+- Baseline model comparison.
+
+Distinguish grid-level supply shortage risk from localized distribution interruption risk.
+
+If historical interruption data remains insufficient, display:
+
+INSUFFICIENT HISTORICAL INTERRUPTION DATA FOR MODEL TRAINING
+
+Do not invent probabilities or claim the system can predict actual blackouts.
+
+If only scenario analysis is possible, clearly label it as scenario-based risk assessment rather than an empirical interruption probability.
+
+## PHASE 7 — DASHBOARD INTEGRATION
+
+Preserve Pages 1–9.
+
+Add a new Page 10:
+
+🌡️ External Factors & Supply Constraints
+
+Include:
+
+1. Temperature and heat monitoring.
+2. Weather condition monitoring.
+3. Electricity demand versus temperature.
+4. Generation company supply limitations.
+5. Power plant availability and outages.
+6. Derated capacity and unavailable MW.
+7. Transmission constraints.
+8. Supply constraint trends.
+9. External factor data completeness and source information.
+
+Enhance the existing demand, supply, and interruption pages where appropriate.
+
+Add a combined analytical view showing:
+
+DEMAND FORECAST vs. AVAILABLE SUPPLY FORECAST
+
+Include operating reserve, supply shortage scenarios, and evidence-based interruption risk status.
+
+Use clear labels for:
+- Historical Actual
+- Current Reported Data
+- Forecast
+- Scenario Projection
+- Unavailable Data
+
+Do not display unavailable data as zero.
+
+Do not show unsupported metrics as real-time monitoring.
+
+## PHASE 8 — 2027 ONWARDS ROADMAP
+
+Prepare the data architecture for continuous monitoring from 2027 onwards.
+
+Separate historical actual observations from future forecasts.
+
+Allow future verified datasets to be appended without destroying existing historical records.
+
+Prepare the system to update:
+- Electricity demand.
+- Available supply.
+- Temperature and weather.
+- Generation company constraints.
+- Power plant outages.
+- Operating reserve.
+- Supply shortage risk.
+- Interruption analytics.
+
+Do not present future projections as actual measurements.
+
+## PHASE 9 — TESTING AND DOCUMENTATION
+
+Create:
+- tests/test_supply_constraints.py
+- tests/test_external_factors.py
+- tests/test_integrated_risk.py
+
+Update the master test runner.
+
+Test:
+- Missing data handling.
+- Incorrect units.
+- Duplicate timestamps.
+- Geographic validation.
+- Time alignment.
+- Supply capacity calculations.
+- Demand forecasting with external variables.
+- Risk classification.
+- Probability calibration, if applicable.
+- Data leakage prevention.
+
+Run the complete existing test suite.
+
+All previous 64 tests must remain passing.
+
+Create:
+- EXTERNAL_FACTORS_DATA_AUDIT.md
+- EXTERNAL_FACTORS_DOCUMENTATION.md
+- SUPPLY_CONSTRAINTS_DOCUMENTATION.md
+- INTEGRATED_RISK_DOCUMENTATION.md
+
+## STRICT RULES
+
+1. Luzon only.
+2. No fabricated historical data.
+3. No unsupported company-level or plant-level supply figures.
+4. No false claims of real-time monitoring.
+5. No confusion between MW and MWh.
+6. No confusion between dependable capacity and available supply.
+7. No unsupported interruption probabilities.
+8. Preserve all existing dashboard functionality.
+9. Keep all sources traceable.
+10. Do not remove existing datasets or overwrite original raw files.
+
+## FINAL REPORT
+
+After implementation, provide:
+1. Files created and modified.
+2. Verified external datasets acquired.
+3. Sources and data coverage.
+4. External factors successfully integrated.
+5. Forecasting improvements and model comparisons.
+6. Supply constraint analysis results.
+7. Interruption probability model status and validation metrics, if available.
+8. Dashboard changes.
+9. Complete test results.
+10. Remaining limitations.
+
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-06T12:02:58+08:00.
+</ADDITIONAL_METADATA>

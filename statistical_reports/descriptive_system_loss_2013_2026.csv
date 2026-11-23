@@ -1,0 +1,2 @@
+Variable,Count,Null_Count,Mean,Std_Dev,Std_Error,Variance,Median,Min,P05,P25_Q1,P75_Q3,P95,Max,Range,IQR,Skewness,Kurtosis_Excess,Coeff_Variation_Pct,Mean_Abs_Dev,Outliers_Count_IQR
+System_Loss_Pct,162,0,2.2882,0.1977,0.0155,0.0391,2.2562,1.8604,1.9365,2.1772,2.4295,2.5998,2.8392,0.9788,0.2523,0.1755,-0.0304,8.64,0.157,1

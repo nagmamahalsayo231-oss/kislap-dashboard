@@ -1,0 +1,144 @@
+Year,Geographic_Entity,Hierarchy_Category,Hierarchy_Level,Parent_Entity,Annual_Energy_Delivery_MWh
+2025,LUZON,Grid Total,1,Top Level,79186641.78529
+2025,NCR,Metropolitan Area,2,LUZON,53665914.891339995
+2025,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,25520726.89395
+2025,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),19282158.32864
+2025,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1378890.9526900002
+2025,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,4053320.99038
+2025,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,2330523.92441
+2025,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,11519422.46116
+2025,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),6238568.5653099995
+2025,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,3741257.0544499997
+2025,REGION V (BICOL REGION),Administrative Region,4,South Luzon,2497311.51086
+2024,LUZON,Grid Total,1,Top Level,77275936.7442
+2024,NCR,Metropolitan Area,2,LUZON,52483058.54789
+2024,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,24792878.196310002
+2024,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),18688598.8464
+2024,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1325921.9687
+2024,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,3919991.9701399994
+2024,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,2231551.27858
+2024,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,11211133.628980001
+2024,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),6104279.34991
+2024,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,3727852.0729000005
+2024,REGION V (BICOL REGION),Administrative Region,4,South Luzon,2376427.27701
+2023,LUZON,Grid Total,1,Top Level,71447445.86395
+2023,NCR,Metropolitan Area,2,LUZON,48947259.00759
+2023,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,22500186.85636
+2023,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),17013822.28812
+2023,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1264239.33819
+2023,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,3513520.60098
+2023,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,2042657.9918
+2023,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,10193404.357150001
+2023,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),5486364.56824
+2023,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,3355976.67643
+2023,REGION V (BICOL REGION),Administrative Region,4,South Luzon,2130387.89181
+2022,LUZON,Grid Total,1,Top Level,68630393.10771
+2022,NCR,Metropolitan Area,2,LUZON,47354613.45395
+2022,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,21275779.65376
+2022,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),16091453.16093
+2022,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1229668.19008
+2022,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,3309273.1701700003
+2022,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1907965.9974800001
+2022,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,9644545.803199999
+2022,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),5184326.49283
+2022,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,3207187.9862199994
+2022,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1977138.50661
+2021,LUZON,Grid Total,1,Top Level,65039150.20201
+2021,NCR,Metropolitan Area,2,LUZON,44733267.433199994
+2021,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,20305882.76881
+2021,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),15364269.159320002
+2021,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1179195.41289
+2021,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,3167220.25948
+2021,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1762333.43767
+2021,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,9255520.04928
+2021,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),4941613.60949
+2021,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,3086242.9100899994
+2021,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1855370.6994000003
+2020,LUZON,Grid Total,1,Top Level,61230562.81854
+2020,NCR,Metropolitan Area,2,LUZON,42443576.00562
+2020,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,18786986.81292
+2020,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),14357688.560139999
+2020,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1142322.41511
+2020,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2975631.1029
+2020,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1652331.88772
+2020,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,8587403.154409999
+2020,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),4429298.25278
+2020,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2733201.48141
+2020,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1696096.77137
+2019,LUZON,Grid Total,1,Top Level,64415629.311710864
+2019,NCR,Metropolitan Area,2,LUZON,45303647.53006
+2019,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,19111981.78165086
+2019,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),14469335.194394492
+2019,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1209218.649733477
+2019,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2944280.161686487
+2019,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1674721.1575894519
+2019,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,8641115.225385075
+2019,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),4642646.58725637
+2019,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2881561.493081563
+2019,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1761085.0941748067
+2018,LUZON,Grid Total,1,Top Level,61102241.31339
+2018,NCR,Metropolitan Area,2,LUZON,42964844.608
+2018,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,18137396.70539
+2018,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),13756989.37059
+2018,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1186847.22706
+2018,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2778722.6363999997
+2018,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1566710.25782
+2018,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,8224709.249309999
+2018,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),4380407.3348
+2018,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2739006.49973
+2018,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1641400.83507
+2017,LUZON,Grid Total,1,Top Level,58486192.00085307
+2017,NCR,Metropolitan Area,2,LUZON,41405764.416
+2017,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,17080427.584853068
+2017,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),12991939.69416307
+2017,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1124654.69933
+2017,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2621743.6458
+2017,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1434379.42473307
+2017,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,7811161.9243
+2017,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),4088487.89069
+2017,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2610194.3649
+2017,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1478293.52579
+2016,LUZON,Grid Total,1,Top Level,57440821.89636
+2016,NCR,Metropolitan Area,2,LUZON,41288981.582
+2016,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,16151840.31436
+2016,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),12249488.10479
+2016,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1102045.57144
+2016,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2481954.77756
+2016,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1321515.63105
+2016,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,7343972.124740001
+2016,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),3902352.20957
+2016,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2426625.67739
+2016,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1475726.53218
+2015,LUZON,Grid Total,1,Top Level,53361326.52486
+2015,NCR,Metropolitan Area,2,LUZON,38736940.96481
+2015,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,14624385.560050001
+2015,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),11140948.86594
+2015,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1066555.25473
+2015,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2240341.36773
+2015,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1108689.42732
+2015,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,6725362.81616
+2015,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),3483436.69411
+2015,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2180139.42956
+2015,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1303297.26455
+2014,LUZON,Grid Total,1,Top Level,50301417.06389
+2014,NCR,Metropolitan Area,2,LUZON,36720582.61038
+2014,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,13580834.45351
+2014,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),10358450.11729
+2014,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,1058155.6106399999
+2014,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2087556.87861
+2014,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,1002404.62564
+2014,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,6210333.0024
+2014,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),3222384.33622
+2014,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2072050.90596
+2014,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1150333.43026
+2013,LUZON,Grid Total,1,Top Level,49107296.561782
+2013,NCR,Metropolitan Area,2,LUZON,36039110.113112
+2013,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,13068186.44867
+2013,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),9896160.478995
+2013,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,985069.1921730001
+2013,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,2017666.22735
+2013,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,942816.491834
+2013,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,5950608.567638
+2013,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),3172025.9696750003
+2013,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,2018557.187541
+2013,REGION V (BICOL REGION),Administrative Region,4,South Luzon,1153468.782134

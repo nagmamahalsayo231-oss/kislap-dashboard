@@ -1,0 +1,1717 @@
+Year,Month_Number,Month_Name,Grid,Island_Group,Country,Geographic_Entity,Hierarchy_Category,Hierarchy_Level,Parent_Entity,Energy_Delivery_MWh
+2025,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5840128.034229999
+2025,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6089870.42084
+2025,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5879540.033259999
+2025,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,7108822.50614
+2025,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,7193535.95094
+2025,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,7076705.626360001
+2025,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6600854.61999
+2025,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6935648.592749999
+2025,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6737107.19762
+2025,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6641633.63074
+2025,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6746975.14789
+2025,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6335820.024529999
+2025,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3946758.58856
+2025,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4166716.58153
+2025,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3984504.88299
+2025,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4750082.28448
+2025,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4821598.4365799995
+2025,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4740803.18467
+2025,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4503540.560439999
+2025,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4730248.884939999
+2025,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4584777.5133
+2025,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4493458.66021
+2025,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4634456.87415
+2025,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4308968.43949
+2025,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1893369.4456699998
+2025,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1923153.83931
+2025,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1895035.1502699996
+2025,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2358740.2216600003
+2025,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2371937.51436
+2025,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2335902.4416900002
+2025,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2097314.0595500004
+2025,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2205399.7078099996
+2025,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2152329.68432
+2025,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2148174.9705299996
+2025,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2112518.2737399996
+2025,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2026851.5850399998
+2025,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1430527.2438599998
+2025,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1455675.0305599999
+2025,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1442496.3036099998
+2025,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1812110.5095200003
+2025,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1806579.77895
+2025,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1754775.6382300002
+2025,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1567649.2525700002
+2025,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1628310.2308799997
+2025,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1606043.5244800004
+2025,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1627793.71508
+2025,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1620582.4638699996
+2025,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1529614.6370299999
+2025,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,109155.83143000003
+2025,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,112281.11145000003
+2025,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,103763.20378
+2025,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,119850.52305000002
+2025,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,117908.15713
+2025,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,122075.54993000001
+2025,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,115475.89745999998
+2025,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,116524.79313999998
+2025,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,118252.89514000001
+2025,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,116642.30692
+2025,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,112786.41589000003
+2025,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,114174.26736999999
+2025,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,309225.0537899999
+2025,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,312014.63483000005
+2025,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,311832.16088000004
+2025,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,388001.80647999985
+2025,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,386726.87314999994
+2025,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,367854.17447
+2025,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,320037.7342800001
+2025,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,316670.59591999993
+2025,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,328144.49629
+2025,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,345442.14846000005
+2025,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,336427.68539999996
+2025,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,330943.62642999995
+2025,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,148665.60067
+2025,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,151948.88133
+2025,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,160054.21055999998
+2025,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,219059.90466999996
+2025,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,217748.71408999996
+2025,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,228499.63384999995
+2025,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,208442.02021000005
+2025,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,219690.96897000002
+2025,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,207143.19101999997
+2025,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,208384.5216
+2025,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,190985.75802999997
+2025,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,169900.5194100001
+2025,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,863480.7579699999
+2025,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,879430.4029499999
+2025,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,866846.7283899997
+2025,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,1085198.2753200005
+2025,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,1084196.03458
+2025,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,1036346.2799800002
+2025,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,923693.6006200002
+2025,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,975423.8728499999
+2025,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,952502.9420300005
+2025,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,957324.7381000001
+2025,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,980382.6045499997
+2025,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,914596.2238199998
+2025,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),462842.2018099999
+2025,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),467478.80875
+2025,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),452538.8466599999
+2025,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),546629.7121399998
+2025,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),565357.7354100001
+2025,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),581126.8034600001
+2025,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),529664.8069800001
+2025,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),577089.4769300001
+2025,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),546286.1598399999
+2025,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),520381.2554499998
+2025,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),491935.8098699999
+2025,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),497236.94800999993
+2025,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,283704.1452899999
+2025,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,290902.75948
+2025,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,273542.98833
+2025,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,321907.0164099999
+2025,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,335345.6949
+2025,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,344386.9638
+2025,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,310399.91657000006
+2025,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,344695.64199000015
+2025,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,329081.7365299999
+2025,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,308345.99319999985
+2025,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,305262.3856999999
+2025,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,293681.8122499999
+2025,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,179138.05651999998
+2025,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,176576.04927000002
+2025,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,178995.85832999993
+2025,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,224722.69572999995
+2025,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,230012.04051000008
+2025,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,236739.83966
+2025,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,219264.89041
+2025,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,232393.83494
+2025,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,217204.42330999995
+2025,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,212035.26225
+2025,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,186673.42416999998
+2025,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,203555.13576000003
+2024,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5694497.13045
+2024,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5834510.77948
+2024,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5834295.2579
+2024,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6843891.44789
+2024,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,7306468.67032
+2024,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,7081213.7076200005
+2024,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6536098.2608900005
+2024,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6797319.64514
+2024,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6495827.22813
+2024,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6409368.04505
+2024,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6440965.739349999
+2024,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6001480.831980001
+2024,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3854165.30402
+2024,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3997476.38279
+2024,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3963495.85836
+2024,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4592801.86632
+2024,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4931843.79612
+2024,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4773254.7226
+2024,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4425364.94945
+2024,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4624527.27606
+2024,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4436857.26187
+2024,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4395163.00492
+2024,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4421923.72853
+2024,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4066184.39685
+2024,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1840331.82643
+2024,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1837034.39669
+2024,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1870799.3995400001
+2024,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2251089.581570001
+2024,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2374624.8741999995
+2024,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2307958.98502
+2024,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2110733.3114400003
+2024,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2172792.36908
+2024,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2058969.9662600004
+2024,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2014205.0401299999
+2024,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2019042.0108199997
+2024,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1935296.4351300006
+2024,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1384023.12273
+2024,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1382111.9700500001
+2024,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1415650.34736
+2024,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1707636.5945300006
+2024,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1796685.0658499994
+2024,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1740039.49235
+2024,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1583777.98098
+2024,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1625937.3736
+2024,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1539141.7126100003
+2024,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1527029.54833
+2024,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1527381.6225299998
+2024,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1459184.0154800005
+2024,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,106813.10014
+2024,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,108890.73367
+2024,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,103007.0187
+2024,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,111616.78517
+2024,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,113814.99194000002
+2024,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,116135.91366
+2024,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,108606.06034
+2024,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,115489.44856999998
+2024,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,114871.73460000003
+2024,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,108847.91633999998
+2024,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,110555.42497000001
+2024,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,107272.84060000004
+2024,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,288588.2134200001
+2024,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,280058.29959999997
+2024,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,293172.06032999995
+2024,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,365310.97268999997
+2024,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,388398.44552999997
+2024,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,370475.56416999985
+2024,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,333352.36907
+2024,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,340326.8220599999
+2024,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,318550.1586499999
+2024,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,310497.05179
+2024,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,315068.3965499999
+2024,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,316193.61627999996
+2024,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,149450.76658
+2024,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,155380.83985
+2024,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,165525.20934
+2024,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,207444.77294000005
+2024,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,211597.17012999998
+2024,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,221349.26567999998
+2024,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,201289.47184
+2024,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,212173.64648999998
+2024,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,202375.99734999996
+2024,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,187418.04253
+2024,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,164024.35095000005
+2024,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,153521.74490000002
+2024,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,839171.0425899999
+2024,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,837782.0969300001
+2024,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,853946.05899
+2024,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,1023264.0637300005
+2024,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,1082874.4582499994
+2024,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,1032078.74884
+2024,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,940530.07973
+2024,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,957947.4564800002
+2024,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,903343.8220100004
+2024,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,920266.5376699999
+2024,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,937733.4500599998
+2024,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,882195.8137000004
+2024,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),456308.70369999995
+2024,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),454922.42663999996
+2024,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),455149.05218
+2024,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),543452.9870400002
+2024,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),577939.80835
+2024,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),567919.4926700001
+2024,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),526955.3304600001
+2024,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),546854.9954800002
+2024,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),519828.2536500001
+2024,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),487175.4918
+2024,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),491660.3882899999
+2024,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),476112.41964999994
+2024,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,279113.63955
+2024,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,284135.76401999994
+2024,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,279057.4535400001
+2024,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,331964.7997700001
+2024,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,353024.57576
+2024,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,343896.60650000005
+2024,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,321525.7686800001
+2024,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,328075.63111000013
+2024,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,316586.4948300001
+2024,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,294297.78874000005
+2024,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,303084.43885
+2024,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,293089.1115499999
+2024,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,177195.06414999996
+2024,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,170786.66262000005
+2024,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,176091.59863999995
+2024,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,211488.18727000002
+2024,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,224915.23258999997
+2024,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,224022.88617000004
+2024,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,205429.56178
+2024,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,218779.36437000002
+2024,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,203241.75882
+2024,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,192877.70305999997
+2024,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,188575.94943999997
+2024,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,183023.3081
+2023,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5081959.750530001
+2023,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5474906.68265
+2023,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5102458.7667
+2023,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6125439.28438
+2023,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6493708.54105
+2023,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6461129.25508
+2023,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6114921.27073
+2023,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6280716.75915
+2023,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6243686.5231800005
+2023,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6119735.65975
+2023,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6134479.153380001
+2023,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5814304.21737
+2023,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3508139.25011
+2023,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3811696.36087
+2023,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3537963.67912
+2023,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4158606.7016
+2023,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4460009.09819
+2023,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4411427.05141
+2023,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4186240.2354200003
+2023,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4320547.165270001
+2023,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4280624.14872
+2023,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4155652.8986
+2023,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4162241.22044
+2023,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3954111.19784
+2023,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1573820.5004200004
+2023,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1663210.3217799999
+2023,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1564495.08758
+2023,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1966832.58278
+2023,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2033699.4428600003
+2023,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,2049702.2036700002
+2023,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1928681.03531
+2023,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1960169.5938799998
+2023,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1963062.3744600003
+2023,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1964082.7611499997
+2023,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1972237.9329400007
+2023,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1860193.0195299997
+2023,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1187815.4417000003
+2023,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1261442.72994
+2023,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1184621.4107
+2023,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1506353.98209
+2023,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1547891.3105400002
+2023,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1548041.94619
+2023,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1460385.5532
+2023,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1459142.6730499999
+2023,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1467957.9321100004
+2023,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1482929.1151299998
+2023,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1492543.7134900007
+2023,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1414696.4799799998
+2023,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101746.78967000004
+2023,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,105634.79887
+2023,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,95070.27770999998
+2023,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,107402.18642
+2023,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,108365.70657000001
+2023,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,110528.49817999998
+2023,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,105938.02044999997
+2023,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101780.92993
+2023,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,108674.17335999999
+2023,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,106561.18749999997
+2023,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,107147.05509
+2023,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,105389.71444
+2023,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,246544.16411
+2023,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,253754.40981000004
+2023,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,240954.50736
+2023,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,318379.51506999996
+2023,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,331084.56276
+2023,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,313433.3027400001
+2023,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,300765.5904300001
+2023,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,295927.65008000005
+2023,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,294281.62052
+2023,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,306327.6595499999
+2023,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,316263.88073999994
+2023,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,295803.73780999996
+2023,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,131183.61755000005
+2023,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,135146.14836000002
+2023,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,134471.20261
+2023,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,176832.97782
+2023,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,187490.18488000002
+2023,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,199145.11282
+2023,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,188606.57661999998
+2023,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,192757.4856199999
+2023,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,187090.90081
+2023,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,185616.92373
+2023,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,168695.15584
+2023,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,155621.70514
+2023,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,708340.8703700003
+2023,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,766907.3728999998
+2023,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,714125.4230199999
+2023,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,903739.3027800003
+2023,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,920950.8563300001
+2023,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,924935.0324499999
+2023,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,865075.3657
+2023,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,868676.6074199998
+2023,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,877911.2374200004
+2023,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,884423.34435
+2023,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,900437.6218200008
+2023,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,857881.3225899998
+2023,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),386005.05872
+2023,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),401767.59184
+2023,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),379873.6768800001
+2023,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),460478.60068999993
+2023,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),485808.13232
+2023,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),501660.2574800002
+2023,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),468295.4821099999
+2023,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),501026.92083
+2023,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),495104.4423499999
+2023,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),481153.64602
+2023,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),479694.21945
+2023,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),445496.53955
+2023,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,239303.67165
+2023,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,254153.42819000004
+2023,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,240063.37882000007
+2023,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,285549.95012999995
+2023,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,299771.16863
+2023,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,303584.78548000014
+2023,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,287134.2235699999
+2023,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,301892.93095
+2023,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,297626.44911999995
+2023,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,289637.15368
+2023,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,288361.20852
+2023,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,268898.32768999995
+2023,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,146701.38707
+2023,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,147614.16365
+2023,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,139810.29806000003
+2023,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,174928.65055999998
+2023,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,186036.96369
+2023,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,198075.47200000007
+2023,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,181161.25854
+2023,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,199133.98988
+2023,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,197477.99323
+2023,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,191516.49234000003
+2023,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,191333.01093
+2023,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,176598.21186
+2022,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4883476.25528
+2022,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5457371.41704
+2022,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5341270.67304
+2022,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5880638.58893
+2022,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6086951.70669
+2022,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6346115.901760001
+2022,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5847965.501979999
+2022,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5841261.966750001
+2022,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5911204.49192
+2022,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5858945.131349999
+2022,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5750626.03802
+2022,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5424565.43495
+2022,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3330559.13575
+2022,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3787312.186
+2022,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3694287.3797199996
+2022,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4022689.13625
+2022,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4169460.60775
+2022,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4357043.422850001
+2022,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4045324.38435
+2022,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4058723.02919
+2022,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4084656.66306
+2022,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4075973.8826599997
+2022,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3967579.34579
+2022,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3761004.28058
+2022,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1552917.1195300003
+2022,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1670059.23104
+2022,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1646983.29332
+2022,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1857949.4526799996
+2022,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1917491.09894
+2022,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1989072.4789100003
+2022,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1802641.1176299998
+2022,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1782538.9375600002
+2022,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1826547.82886
+2022,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1782971.2486899996
+2022,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1783046.69223
+2022,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1663561.15437
+2022,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1166041.1244400002
+2022,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1258432.42927
+2022,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1252360.51196
+2022,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1415817.5355399996
+2022,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1459287.4256799999
+2022,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1509113.9971000003
+2022,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1361565.5802599997
+2022,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1332925.3259700001
+2022,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1370444.5323
+2022,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1337633.8607699997
+2022,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1355104.82766
+2022,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1272726.0099799999
+2022,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,97371.02141000002
+2022,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,100707.39821
+2022,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,94385.6903
+2022,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,104789.31735000004
+2022,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,102019.25714999998
+2022,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,107795.12117999999
+2022,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,103360.2512
+2022,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,104476.23096000002
+2022,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,105655.51513
+2022,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,102453.20090000001
+2022,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,104712.77144
+2022,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101942.41485000002
+2022,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,237152.22894
+2022,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,255354.84418000004
+2022,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,254769.33369
+2022,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,297440.3365299999
+2022,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,299043.88177999994
+2022,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,306217.71331000014
+2022,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,284654.0979900001
+2022,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,271432.18669000006
+2022,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,280761.40329
+2022,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,272241.54273999995
+2022,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,284808.66610000003
+2022,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,265396.93492999993
+2022,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,130281.98232999998
+2022,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,133742.07784
+2022,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,138685.99021000002
+2022,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,160024.9241
+2022,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,174642.68601000003
+2022,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,188025.44269
+2022,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,170724.19546000002
+2022,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,170158.70802
+2022,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,178608.41294999997
+2022,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,160998.92498000004
+2022,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,158967.94408000002
+2022,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,143104.70881
+2022,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,701235.8917600001
+2022,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,768628.1090399999
+2022,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,764519.4977599999
+2022,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,853562.9575599995
+2022,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,883581.6007399999
+2022,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,907075.7199200001
+2022,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,802827.0356099996
+2022,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,786858.2003
+2022,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,805419.2009300002
+2022,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,801940.1921499997
+2022,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,806615.4460399998
+2022,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,762281.95139
+2022,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),386875.99509
+2022,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),411626.8017699999
+2022,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),394622.7813599999
+2022,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),442131.9171399999
+2022,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),458203.67326000007
+2022,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),479958.48181
+2022,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),441075.5373699999
+2022,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),449613.61159000004
+2022,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),456103.29656
+2022,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),445337.38791999995
+2022,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),427941.86457
+2022,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),390835.14439000003
+2022,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,243158.21714999998
+2022,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,260066.50918999992
+2022,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,246843.45484999992
+2022,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,273891.7000899999
+2022,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,278338.70774
+2022,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,296343.50397
+2022,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,272629.11383999995
+2022,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,281187.55115
+2022,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,280730.19776999997
+2022,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,272883.1486099999
+2022,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,264405.18909
+2022,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,236710.69277
+2022,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,143717.77794000003
+2022,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,151560.29257999998
+2022,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,147779.32650999998
+2022,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,168240.21705
+2022,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,179864.96552000006
+2022,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,183614.97784
+2022,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,168446.42352999997
+2022,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,168426.06044000003
+2022,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,175373.09879000002
+2022,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,172454.23931000003
+2022,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,163536.67548
+2022,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,154124.45162000004
+2021,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4772200.8642299995
+2021,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4950315.39231
+2021,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4963973.99502
+2021,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5499004.36347
+2021,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5875749.668570001
+2021,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6061707.515860001
+2021,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5477240.53898
+2021,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5587525.857159999
+2021,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5522892.30378
+2021,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5460394.32859
+2021,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5753856.94072
+2021,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5114288.433320001
+2021,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3284468.37911
+2021,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3457529.877
+2021,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3431345.1164499996
+2021,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3734627.542
+2021,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4022065.065
+2021,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4173838.728
+2021,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3760537.5818499997
+2021,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3823937.2342799995
+2021,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3786550.6474499996
+2021,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3772783.5956899994
+2021,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3964644.1735
+2021,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3520939.4928699997
+2021,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1487732.4851199999
+2021,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1492785.5153100002
+2021,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1532628.8785700002
+2021,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1764376.82147
+2021,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1853684.6035700003
+2021,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1887868.7878600003
+2021,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1716702.95713
+2021,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1763588.6228799997
+2021,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1736341.6563300001
+2021,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1687610.7329000002
+2021,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1789212.76722
+2021,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1593348.9404500006
+2021,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1130498.79617
+2021,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1128150.8771600001
+2021,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1159502.8006100003
+2021,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1347864.9405
+2021,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1412191.7195300004
+2021,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1426183.4842000003
+2021,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1300844.19271
+2021,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1318344.8861599998
+2021,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1312718.1414
+2021,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1269498.6778700002
+2021,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1354479.48606
+2021,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1203991.1569500004
+2021,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,96008.43783
+2021,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,97975.85781999999
+2021,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,91036.72948999998
+2021,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99814.63435000001
+2021,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,97733.36164000002
+2021,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,104057.02749
+2021,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99170.39825000001
+2021,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99837.44704999999
+2021,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99106.26814000001
+2021,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,95693.25029000001
+2021,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101629.03613000001
+2021,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,97132.96441000002
+2021,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,239598.60489999998
+2021,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,229715.63095999998
+2021,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,239952.02742999996
+2021,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,281122.32240999996
+2021,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,298102.95558
+2021,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,294193.76344
+2021,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,269756.82034
+2021,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,263180.47160000005
+2021,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,268185.77368
+2021,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,257231.53644000003
+2021,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,280693.22647999995
+2021,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,245487.12622
+2021,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,110654.06547
+2021,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,111944.52427000001
+2021,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,125202.4238
+2021,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,147570.65601
+2021,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,168445.26744999996
+2021,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,179140.59450000004
+2021,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,162933.79859999995
+2021,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,169521.92357
+2021,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,157655.05422999995
+2021,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,148712.47386000003
+2021,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,152564.98485
+2021,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,127987.67106000001
+2021,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,684237.6879700001
+2021,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,688514.8641100002
+2021,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,703311.6198900002
+2021,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,819357.32773
+2021,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,847910.1348600003
+2021,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,848792.0987700002
+2021,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,768983.17552
+2021,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,785805.0439399998
+2021,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,787771.04535
+2021,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,767861.41728
+2021,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,819592.2386000002
+2021,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,733383.3952600005
+2021,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),357233.68895
+2021,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),364634.63815
+2021,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),373126.0779599999
+2021,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),416511.88097000006
+2021,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),441492.88404
+2021,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),461685.30366
+2021,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),415858.76441999996
+2021,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),445243.73671999987
+2021,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),423623.5149300001
+2021,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),418112.05503
+2021,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),434733.28116
+2021,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),389357.7835
+2021,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,227707.05872999996
+2021,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,231479.91536
+2021,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,237351.13763999994
+2021,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,261912.55653
+2021,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,277570.30542999995
+2021,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,286330.67873999994
+2021,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,256440.90035999994
+2021,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,273657.4251399999
+2021,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,259534.95925000004
+2021,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,261580.44230999998
+2021,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,270450.6326
+2021,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,242226.898
+2021,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,129526.63021999999
+2021,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,133154.72279
+2021,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,135774.94032
+2021,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,154599.32444000003
+2021,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,163922.57861000003
+2021,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,175354.62492000003
+2021,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,159417.86406000002
+2021,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,171586.31157999998
+2021,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,164088.55568000008
+2021,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,156531.61272
+2021,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,164282.64856000003
+2021,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,147130.8855
+2020,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5015094.46201
+2020,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5116274.2327000005
+2020,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4883499.86921
+2020,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4418170.58866
+2020,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4907495.22233
+2020,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5582743.88609
+2020,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5334407.81762
+2020,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5218409.71267
+2020,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5592918.48023
+2020,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5189666.314990001
+2020,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4999509.600769999
+2020,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4972372.63126
+2020,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3491810.664000001
+2020,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3609053.544
+2020,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3399208.568
+2020,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3016960.3292300003
+2020,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3381282.5775900004
+2020,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3859356.58719
+2020,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3667197.6438
+2020,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3584087.8086900003
+2020,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3874621.0589
+2020,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3594694.3227700004
+2020,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3518262.9360999996
+2020,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3447039.96535
+2020,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1523283.7980099996
+2020,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1507220.6887
+2020,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1484291.3012100002
+2020,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1401210.2594299996
+2020,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1526212.6447400001
+2020,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1723387.2989000003
+2020,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1667210.17382
+2020,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1634321.9039800002
+2020,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1718297.4213299996
+2020,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1594971.99222
+2020,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1481246.6646699999
+2020,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1525332.6659100002
+2020,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1172411.0620499996
+2020,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1138751.8362
+2020,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1135488.55673
+2020,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1082729.2302699997
+2020,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1166293.2253100001
+2020,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1310653.1430100002
+2020,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1262792.5030299998
+2020,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1236005.0446700002
+2020,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1294346.8548099997
+2020,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1215700.77494
+2020,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1182639.8796099997
+2020,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1159876.4495100002
+2020,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101893.70592000002
+2020,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,102707.93241999998
+2020,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93896.99848999998
+2020,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,91305.56106000002
+2020,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90203.20748
+2020,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,96202.64134
+2020,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,92556.63662000002
+2020,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,96527.68858999998
+2020,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,97407.58636
+2020,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,92173.40651
+2020,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93878.76674999998
+2020,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93568.28357
+2020,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,239903.01489999998
+2020,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,227656.10317999995
+2020,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,234935.94220999992
+2020,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,222629.89020999998
+2020,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,249030.54412000004
+2020,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,273676.67828999995
+2020,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,259209.61105000007
+2020,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,256187.65927999996
+2020,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,272236.83339
+2020,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,250189.90102
+2020,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,250468.27502000003
+2020,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,239506.65023000006
+2020,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,121004.09331
+2020,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,113283.52795000002
+2020,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,126866.89497000002
+2020,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,139028.49255000002
+2020,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,149890.93154000002
+2020,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,160031.93831999996
+2020,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,155241.47272999998
+2020,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,149726.48067
+2020,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,158367.01113
+2020,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,138449.18991
+2020,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,124465.44767999998
+2020,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,115976.40696000001
+2020,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,709610.2479199996
+2020,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,695104.27265
+2020,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,679788.7210600001
+2020,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,629765.2864499998
+2020,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,677168.54217
+2020,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,780741.8850600002
+2020,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,755784.7826299997
+2020,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,733563.2161300002
+2020,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,766335.4239299997
+2020,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,734888.2775
+2020,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,713827.3901599998
+2020,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,710825.1087500001
+2020,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),350872.73595999996
+2020,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),368468.85250000004
+2020,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),348802.74448
+2020,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),318481.02916000003
+2020,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),359919.41943
+2020,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),412734.15589000005
+2020,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),404417.67079000006
+2020,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),398316.85930999997
+2020,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),423950.5665199999
+2020,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),379271.21728
+2020,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),298606.78506
+2020,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),365456.21640000003
+2020,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,216556.47738999996
+2020,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,230635.96396000005
+2020,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,214782.88035999998
+2020,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,185064.89611
+2020,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,211609.29502
+2020,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,244679.99727
+2020,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,244267.00268
+2020,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,241160.21621
+2020,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,258419.88843999986
+2020,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,227300.51528000002
+2020,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,225636.94848
+2020,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,233087.40021000005
+2020,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,134316.25857
+2020,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,137832.88853999999
+2020,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,134019.86411999998
+2020,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,133416.13305
+2020,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,148310.12441000002
+2020,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,168054.15862000003
+2020,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,160150.66811000006
+2020,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,157156.64309999996
+2020,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,165530.67807999998
+2020,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,151970.702
+2020,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,72969.83658000002
+2020,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,132368.81618999998
+2019,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4743996.0731
+2019,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4854232.4985
+2019,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4831541.769339999
+2019,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5686628.69559
+2019,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5771342.10185
+2019,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,6019049.152150863
+2019,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5514202.523560001
+2019,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5479024.8537099995
+2019,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5434744.597519999
+2019,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5545858.18006
+2019,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5516354.66086
+2019,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5018654.205469999
+2019,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3317017.4929
+2019,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3436429.29294
+2019,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3399886.11012
+2019,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3983669.33206
+2019,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4050773.9401599998
+2019,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,4218401.09326
+2019,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3874893.9460500004
+2019,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3842380.0105999997
+2019,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3830735.8142199996
+2019,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3893139.25087
+2019,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3876482.8825700004
+2019,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3579838.36431
+2019,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1426978.5801999995
+2019,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1417803.20556
+2019,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1431655.6592199998
+2019,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1702959.36353
+2019,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1720568.1616900004
+2019,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1800648.0588908624
+2019,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1639308.57751
+2019,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1636644.8431099998
+2019,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1604008.7833000002
+2019,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1652718.9291899998
+2019,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1639871.7782899998
+2019,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1438815.8411599998
+2019,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1081713.9173799995
+2019,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1063614.85964
+2019,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1081910.19091
+2019,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1292691.61598
+2019,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1287972.2104300004
+2019,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1351377.1928944923
+2019,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1240901.72162
+2019,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1233248.9602299999
+2019,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1206897.97995
+2019,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1252079.3787099998
+2019,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1240683.86459
+2019,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1136243.30206
+2019,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,98969.08021
+2019,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,100470.12011
+2019,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,92544.27478
+2019,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101894.32936
+2019,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,101175.59956000002
+2019,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,103962.81529347709
+2019,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99561.06672999999
+2019,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,104297.68141000002
+2019,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,103858.56152999999
+2019,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,100476.28351
+2019,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,102797.60196000001
+2019,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99211.23527999996
+2019,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,223257.18267999997
+2019,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,208454.08592000004
+2019,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,217089.44003000003
+2019,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,272028.7047399999
+2019,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,273644.11372
+2019,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,276674.15905648697
+2019,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,251889.50508
+2019,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,247333.36575
+2019,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,238095.16917
+2019,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,252750.84118
+2019,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,250261.72426000002
+2019,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,232801.87009999997
+2019,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,117370.34970999997
+2019,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,121522.08489999999
+2019,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,123894.47653
+2019,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,155138.0504
+2019,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,153440.42647
+2019,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,165714.2049894519
+2019,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,154943.90162000002
+2019,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,159785.07554999998
+2019,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,146053.8573
+2019,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,139612.53376999998
+2019,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,126834.17883
+2019,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,110412.01752
+2019,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,642117.3047799997
+2019,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,633168.5687099999
+2019,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,648381.9995699998
+2019,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,763630.5314800001
+2019,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,759712.0706800002
+2019,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,805026.0135550764
+2019,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,734507.24819
+2019,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,721832.83752
+2019,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,718890.3919500001
+2019,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,759239.7202499999
+2019,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,760790.35954
+2019,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,693818.1791599999
+2019,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),345264.66282
+2019,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),354188.34592
+2019,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),349745.46831
+2019,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),410267.74755
+2019,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),432595.95126
+2019,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),449270.8659963702
+2019,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),398406.85589
+2019,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),403395.88287999993
+2019,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),397110.80335000006
+2019,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),400639.55048
+2019,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),399187.9137
+2019,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),302572.53909999994
+2019,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,216728.72126000002
+2019,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,224665.81921000002
+2019,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,219110.8887
+2019,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,254806.22320999997
+2019,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,267012.84391999996
+2019,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,274409.6673715633
+2019,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,241036.87221000006
+2019,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,243761.30230999994
+2019,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,236529.33236000006
+2019,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,240875.5222
+2019,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,243042.93862
+2019,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,219581.36170999994
+2019,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,128535.94156000002
+2019,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,129522.52670999998
+2019,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,130634.57961
+2019,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,155461.52433999997
+2019,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,165583.10734000005
+2019,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,174861.19862480686
+2019,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,157369.98367999998
+2019,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,159634.58057
+2019,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,160581.47099000003
+2019,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,159764.02828
+2019,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,156144.97507999997
+2019,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,82991.17738999998
+2018,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4577953.29534
+2018,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4815105.63322
+2018,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4571647.782
+2018,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5096263.688999999
+2018,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5471783.901000001
+2018,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5359835.685
+2018,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5073757.3318300005
+2018,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5201592.06819
+2018,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5221966.83447
+2018,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5284974.1383
+2018,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5247171.34474
+2018,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5180189.6103
+2018,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3213787.791
+2018,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3395905.447
+2018,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3215989.244
+2018,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3533150.32
+2018,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3829768.416
+2018,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3742621.82
+2018,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3553901.296
+2018,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3646114.41
+2018,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3708399.966
+2018,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3708400.966
+2018,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3708401.966
+2018,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3708402.966
+2018,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1364165.5043399998
+2018,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1419200.18622
+2018,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1355658.538
+2018,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1563113.369
+2018,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1642015.4849999999
+2018,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1617213.865
+2018,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1519856.03583
+2018,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1555477.6581899999
+2018,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1513566.8684699999
+2018,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1576573.1723
+2018,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1538769.3787399998
+2018,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1471786.6442999996
+2018,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1047467.1298299996
+2018,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1079204.1926600002
+2018,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1033725.5819999999
+2018,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1188965.966
+2018,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1262608.9589999998
+2018,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1231422.173
+2018,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1147379.83696
+2018,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1168032.55535
+2018,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1130362.86924
+2018,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1199546.00324
+2018,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1158852.63246
+2018,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1109421.4708499997
+2018,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,98705.93324999997
+2018,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,100108.60402999997
+2018,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88101.15699999999
+2018,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,102059.865
+2018,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,100317.562
+2018,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,104682.835
+2018,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99736.46173000001
+2018,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,103227.55612000002
+2018,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93267.18633000001
+2018,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,98428.05545
+2018,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,99860.99231999999
+2018,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,98351.01883
+2018,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,218847.21662999998
+2018,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,216843.90003
+2018,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,213530.449
+2018,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,246676.66200000007
+2018,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,261808.04499999998
+2018,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,244969.40599999996
+2018,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,224765.32754999996
+2018,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,228993.74723999997
+2018,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,217913.82543
+2018,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,239602.75242000003
+2018,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,234540.81620000006
+2018,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,230230.48889999994
+2018,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,107021.72164
+2018,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,111039.20497
+2018,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,113571.36699999997
+2018,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,134857.128
+2018,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,149403.74699999997
+2018,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,155783.90499999997
+2018,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,140265.78048
+2018,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,149373.85967
+2018,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,127738.14417000001
+2018,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,136191.91799
+2018,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,120064.39622999997
+2018,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,121399.08567
+2018,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,622892.2583099997
+2018,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,651212.4836300001
+2018,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,618522.6089999999
+2018,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,705372.3109999999
+2018,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,751079.605
+2018,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,725986.0270000001
+2018,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,682612.2671999999
+2018,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,686437.3923199999
+2018,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,691443.71331
+2018,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,725323.2773800001
+2018,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,704386.4277099998
+2018,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,659440.8774499998
+2018,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),316698.3745100001
+2018,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),339995.99356
+2018,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),321932.95599999995
+2018,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),374147.40300000005
+2018,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),379406.52599999995
+2018,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),385791.69200000004
+2018,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),372476.1988700001
+2018,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),387445.10283999995
+2018,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),383203.99923
+2018,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),377027.16906
+2018,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),379916.7462799999
+2018,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),362365.1734499999
+2018,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,200109.75169000006
+2018,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,219311.58199999997
+2018,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,207395.88999999993
+2018,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,239409.95800000004
+2018,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,234043.98599999998
+2018,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,236593.995
+2018,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,229974.28496000002
+2018,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,238782.02913999994
+2018,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,238383.57013000004
+2018,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,235008.09666
+2018,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,236448.47272999992
+2018,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,223544.88341999994
+2018,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,116588.62282000002
+2018,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,120684.41156000004
+2018,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,114537.06600000002
+2018,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,134737.44499999998
+2018,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,145362.54
+2018,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,149197.69700000001
+2018,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,142501.91391000003
+2018,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,148663.07369999998
+2018,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,144820.42909999998
+2018,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,142019.0724
+2018,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,143468.27354999998
+2018,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,138820.29002999997
+2017,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4345615.5908491295
+2017,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4389549.144754861
+2017,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4329150.3066592
+2017,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4958165.30251068
+2017,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5293003.97686351
+2017,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5333705.46858033
+2017,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4949136.85715913
+2017,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5156670.334197899
+2017,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5096754.97947312
+2017,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4932217.62008
+2017,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4969337.33340521
+2017,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4732885.08632
+2017,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3123073.654
+2017,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3130003.311
+2017,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3082429.673
+2017,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3504803.832
+2017,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3758149.082
+2017,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3758993.492
+2017,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3488435.586
+2017,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3648656.678
+2017,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3588613.064
+2017,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3478523.615
+2017,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3483757.227
+2017,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3360325.202
+2017,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1222541.9368491299
+2017,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1259545.8337548599
+2017,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1246720.6336592003
+2017,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1453361.47051068
+2017,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1534854.89486351
+2017,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1574711.97658033
+2017,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1460701.2711591301
+2017,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1508013.6561979
+2017,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1508141.9154731198
+2017,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1453694.00508
+2017,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1485580.1064052102
+2017,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1372559.8843199997
+2017,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),963241.1815891298
+2017,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),956184.1841248599
+2017,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),955745.9480392002
+2017,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1119285.76133068
+2017,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1160313.12918351
+2017,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1186923.31459033
+2017,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1105495.55544913
+2017,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1132591.7715279
+2017,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1139437.44246312
+2017,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1099498.61085
+2017,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1129388.8996452102
+2017,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1043833.8953699999
+2017,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,89650.82897999999
+2017,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93827.26084999999
+2017,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,86721.44117000003
+2017,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,95031.62834000001
+2017,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93480.39805000002
+2017,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,97587.264
+2017,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,89969.21737999999
+2017,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,91861.86755999998
+2017,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,98010.99530000002
+2017,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,96280.33629
+2017,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,98875.11417
+2017,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93358.34724
+2017,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,201824.14563999997
+2017,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,193754.32551999998
+2017,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,195867.71121000004
+2017,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,232490.36982999998
+2017,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,237041.82372000001
+2017,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,241018.17461
+2017,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,224512.70163999996
+2017,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,217487.98312999995
+2017,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,224509.8426
+2017,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,215748.45601
+2017,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,226381.91654
+2017,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,211106.19535000002
+2017,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,96614.10839913
+2017,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,93987.19130486
+2017,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,99479.6828592
+2017,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,123014.60412067999
+2017,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,127593.28893351
+2017,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,137065.03376033
+2017,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,132497.26421913004
+2017,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,138700.73967789995
+2017,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,135043.53967311996
+2017,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,129725.96376
+2017,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,118938.00662521
+2017,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,101720.0014
+2017,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,575152.0985699999
+2017,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,574615.4064499999
+2017,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,573677.1128
+2017,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,668749.15904
+2017,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,702197.61848
+2017,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,711252.8422200001
+2017,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,658516.3722100001
+2017,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,684541.18116
+2017,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,681873.0648899999
+2017,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,657743.85479
+2017,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,685193.8623100001
+2017,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,637649.3513799999
+2017,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),259300.75525999992
+2017,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),303361.64962999994
+2017,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),290974.68562
+2017,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),334075.70918
+2017,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),374541.76568
+2017,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),387788.66198999994
+2017,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),355205.7157100001
+2017,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),375421.88467
+2017,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),368704.4730099999
+2017,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),354195.39423
+2017,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),356191.20676000003
+2017,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),328725.9889499999
+2017,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,188245.01522999993
+2017,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,200731.15558
+2017,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,186429.94611000002
+2017,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,208140.71467000002
+2017,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,236568.69488000002
+2017,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,244064.38438999993
+2017,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,225494.33243000007
+2017,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,235584.30082
+2017,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,231564.0356899999
+2017,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,222966.77429
+2017,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,225807.07394000003
+2017,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,204597.9368699999
+2017,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,71055.74002999999
+2017,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,102630.49404999996
+2017,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,104544.73950999998
+2017,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,125934.99451000002
+2017,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,137973.0708
+2017,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,143724.27760000003
+2017,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,129711.38328
+2017,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,139837.58385
+2017,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,137140.43732
+2017,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,131228.61994
+2017,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,130384.13282000001
+2017,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,124128.05208000004
+2016,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4303291.12382
+2016,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4460523.72002
+2016,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4399185.81157
+2016,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5065824.80327
+2016,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5174097.33165
+2016,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5223917.45536
+2016,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4888760.34385
+2016,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,5015440.50611
+2016,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4926293.46299
+2016,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4698831.79212
+2016,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4769172.52256
+2016,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4515483.02304
+2016,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3092204.978
+2016,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3247103.091
+2016,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3177394.441
+2016,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3645688.107
+2016,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3718727.59
+2016,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3763990.544
+2016,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3504235.756
+2016,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3607073.845
+2016,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3515589.498
+2016,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3384084.042
+2016,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3407317.23
+2016,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3225572.46
+2016,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1211086.1458200002
+2016,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1213420.62902
+2016,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1221791.3705700003
+2016,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1420136.6962700002
+2016,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1455369.7416500002
+2016,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1459926.9113599998
+2016,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1384524.5878500002
+2016,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1408366.6611100002
+2016,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1410703.96499
+2016,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1314747.75012
+2016,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1361855.29256
+2016,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1289910.56304
+2016,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),919410.86886
+2016,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),925727.1104
+2016,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),934750.0320600002
+2016,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1086437.74454
+2016,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1109223.42458
+2016,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1105232.68639
+2016,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1052861.25148
+2016,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1057881.5643000002
+2016,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1056087.44174
+2016,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),989689.6514399999
+2016,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1035880.5329099998
+2016,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),976305.79609
+2016,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90726.18419999997
+2016,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93274.57456000001
+2016,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88373.57382
+2016,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,94477.07277
+2016,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93188.54883
+2016,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,96192.88996
+2016,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,93104.80027
+2016,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,95608.73374
+2016,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,95053.82912000001
+2016,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,83769.73344
+2016,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,89445.83754000001
+2016,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88829.79319000001
+2016,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,185888.51776
+2016,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,182058.59833999997
+2016,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,189898.18212000004
+2016,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,225537.99061
+2016,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,230654.2729
+2016,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,226248.07167999994
+2016,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,213611.42675000004
+2016,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,210025.24317000003
+2016,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,205970.21547
+2016,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,196466.85456999997
+2016,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,214399.22564999995
+2016,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,201196.17854000002
+2016,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,93745.96394000002
+2016,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,91275.76564000001
+2016,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,98106.79743
+2016,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,118542.90856
+2016,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,122460.63629
+2016,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,127482.03766999999
+2016,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,124226.16928999998
+2016,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,127314.20844000002
+2016,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,129450.40788000001
+2016,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,103653.1725
+2016,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,94189.55724
+2016,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,91068.00617000001
+2016,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,549050.20296
+2016,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,559118.17186
+2016,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,558371.4786900001
+2016,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,647879.7726000001
+2016,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,662919.9665600001
+2016,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,655309.6870800001
+2016,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,621918.8551700001
+2016,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,624933.3789500002
+2016,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,625612.9892699999
+2016,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,605799.89093
+2016,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,637845.9124799999
+2016,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,595211.8181899999
+2016,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),291675.27696000005
+2016,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),287693.51862000005
+2016,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),287041.3385099999
+2016,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),333698.95173
+2016,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),346146.31707000005
+2016,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),354694.22497
+2016,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),331663.33637000003
+2016,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),350485.09680999996
+2016,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),354616.52325
+2016,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),325058.09868
+2016,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),325974.75965
+2016,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),313604.76695
+2016,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,183286.87983000005
+2016,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,182486.50404000003
+2016,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,180169.55723999994
+2016,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,207238.10661999998
+2016,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,211793.44622
+2016,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,217819.54677999998
+2016,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,204959.06944000002
+2016,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,218197.59950999994
+2016,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,215722.86035000003
+2016,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,202562.84264
+2016,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,204439.78944000002
+2016,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,197949.47528
+2016,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,108388.39712999998
+2016,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,105207.01458
+2016,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,106871.78126999999
+2016,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,126460.84511000002
+2016,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,134352.87085000004
+2016,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,136874.67819
+2016,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,126704.26692999998
+2016,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,132287.49730000002
+2016,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,138893.6629
+2016,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,122495.25604000001
+2016,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,121534.97021
+2016,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,115655.29167
+2015,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3736459.90453
+2015,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4063316.29725
+2015,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3894262.99978
+2015,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4468129.42593
+2015,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4707006.47779
+2015,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4917056.46229
+2015,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4484182.84894
+2015,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4706990.93279
+2015,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4767531.35464
+2015,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4530455.55071
+2015,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4728196.82917
+2015,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4357737.44104
+2015,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2696778.354
+2015,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2976274.0758099994
+2015,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2829354.665
+2015,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3221306.559
+2015,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3410710.818
+2015,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3556965.028
+2015,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3261428.006
+2015,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3412583.874
+2015,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3461604.257
+2015,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3333621.368
+2015,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3416487.43
+2015,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3159826.53
+2015,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1039681.5505299999
+2015,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1087042.2214400002
+2015,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1064908.33478
+2015,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1246822.8669300003
+2015,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1296295.65979
+2015,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1360091.43429
+2015,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1222754.8429400001
+2015,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1294407.05879
+2015,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1305927.0976399998
+2015,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1196834.1827100003
+2015,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1311709.39917
+2015,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1197910.9110400002
+2015,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),791010.89692
+2015,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),827387.4081300001
+2015,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),815683.1941
+2015,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),959539.4719000002
+2015,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),992088.7062199999
+2015,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1033808.54856
+2015,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),921786.8761300001
+2015,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),982692.02395
+2015,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),1000935.4896499999
+2015,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),902795.7598800003
+2015,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),995779.3529
+2015,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),917441.1376
+2015,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88562.00458000001
+2015,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90189.9358
+2015,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,82330.32333000001
+2015,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,92071.11958999999
+2015,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90623.18034
+2015,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,92273.12127
+2015,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88851.77659000001
+2015,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88842.14172
+2015,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90680.38360999999
+2015,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,81533.57470000001
+2015,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,91922.66172999999
+2015,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88675.03147
+2015,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,162875.62139999997
+2015,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,163335.27302000002
+2015,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,163836.23973000003
+2015,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,196418.17664000005
+2015,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,204064.4594
+2015,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,210783.80498
+2015,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,178758.04379999998
+2015,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,194525.26931999996
+2015,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,201951.27506999997
+2015,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,176474.58477999998
+2015,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,198682.09734
+2015,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,188636.52225000004
+2015,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,69463.15637
+2015,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,71821.9189
+2015,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,77728.20420999998
+2015,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,90141.44712000001
+2015,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,96179.59904000002
+2015,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,109281.67161
+2015,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,100533.17351
+2015,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,103219.31219999999
+2015,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,105373.66434
+2015,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,93629.49295000001
+2015,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,100555.40078
+2015,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,90762.38629
+2015,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,470110.1145699999
+2015,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,502040.28041
+2015,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,491788.42683
+2015,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,580908.7285500001
+2015,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,601221.4674399999
+2015,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,621469.9506999999
+2015,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,553643.8822300001
+2015,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,596105.30071
+2015,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,602930.1666299999
+2015,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,551158.1074500002
+2015,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,604619.19305
+2015,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,549367.19759
+2015,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),248670.65360999998
+2015,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),259654.81331000006
+2015,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),249225.14068
+2015,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),287283.39503
+2015,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),304206.95357
+2015,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),326282.88573000004
+2015,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),300967.96681
+2015,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),311715.0348399999
+2015,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),304991.60799
+2015,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),294038.42282999994
+2015,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),315930.04627
+2015,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),280469.77344
+2015,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,160529.03684999997
+2015,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,167858.24871
+2015,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,158628.36895000003
+2015,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,180520.25261000003
+2015,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,190961.19121000002
+2015,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,204902.20601000002
+2015,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,188003.63443000003
+2015,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,193317.59371999995
+2015,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,185026.00796000002
+2015,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,177970.18584999995
+2015,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,195795.73669
+2015,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,176626.96657000002
+2015,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,88141.61675999999
+2015,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,91796.56460000003
+2015,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,90596.77173
+2015,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,106763.14242000002
+2015,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,113245.76235999998
+2015,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,121380.67972
+2015,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,112964.33237999998
+2015,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,118397.44111999999
+2015,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,119965.60002999999
+2015,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,116068.23698
+2015,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,120134.30957999999
+2015,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,103842.80687
+2014,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3699889.41112
+2014,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3919502.17222
+2014,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3713672.9649300007
+2014,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4323130.15969
+2014,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4548287.95914
+2014,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4646013.8412500005
+2014,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4029430.5352100004
+2014,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4349365.827810001
+2014,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4326035.924550001
+2014,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4285076.8951200005
+2014,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4375457.93299
+2014,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4085553.4398600003
+2014,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2708678.127
+2014,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2891594.46777
+2014,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2720537.1030900003
+2014,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3116550.8141600005
+2014,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3295587.49863
+2014,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3382342.81373
+2014,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2936461.149
+2014,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3187343.039
+2014,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3179844.364
+2014,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3125005.436
+2014,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3191980.195
+2014,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2984657.603
+2014,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,991211.2841200001
+2014,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1027907.7044499998
+2014,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,993135.8618400001
+2014,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1206579.3455299996
+2014,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1252700.46051
+2014,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1263671.02752
+2014,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1092969.38621
+2014,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1162022.7888100003
+2014,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1146191.56055
+2014,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1160071.4591200002
+2014,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1183477.73799
+2014,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1100895.83686
+2014,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),747436.5461200001
+2014,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),779377.4157799999
+2014,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),754488.1624700001
+2014,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),918904.7954099997
+2014,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),947828.5014599999
+2014,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),949780.1837599999
+2014,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),866856.37829
+2014,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),898535.7135700001
+2014,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),872777.15808
+2014,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),882249.0061000001
+2014,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),897932.2946200001
+2014,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),842283.96163
+2014,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,86626.64824
+2014,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90101.24725999997
+2014,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,81953.75442999999
+2014,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,90247.06753999997
+2014,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,89852.87035999999
+2014,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,91969.83948
+2014,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,87935.52852999998
+2014,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,89746.78536000001
+2014,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,86875.24073
+2014,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,87003.62321
+2014,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88158.13202
+2014,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,87684.87348000002
+2014,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,141530.09826000003
+2014,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,148482.70351
+2014,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,150503.2831
+2014,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,193077.86638999998
+2014,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,196142.8082
+2014,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,191272.27727999998
+2014,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,178042.02226
+2014,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,180350.0285
+2014,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,170002.22780999998
+2014,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,179509.18486
+2014,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,183584.12488
+2014,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,175060.25355999995
+2014,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,66495.52246000001
+2014,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,68121.50610999999
+2014,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,69178.13952
+2014,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,88604.52183000001
+2014,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,92306.98449999999
+2014,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,100295.32121000001
+2014,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,92072.09150000001
+2014,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,95839.94640999999
+2014,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,89024.68741
+2014,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,84914.82109000001
+2014,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,81549.46878999998
+2014,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,74001.61481
+2014,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,452784.27716
+2014,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,472671.95889999997
+2014,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,452852.9854200001
+2014,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,546975.3396499997
+2014,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,569525.8384
+2014,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,566242.74579
+2014,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,508806.73600000003
+2014,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,532598.9533000002
+2014,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,526875.0021299999
+2014,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,530821.3769400001
+2014,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,544640.5689300001
+2014,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,505537.21978000004
+2014,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),243774.73800000004
+2014,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),248530.28866999995
+2014,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),238647.69937
+2014,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),287674.55012
+2014,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),304871.95905
+2014,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),313890.84376
+2014,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),226113.00791999995
+2014,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),263487.07524000003
+2014,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),273414.40247
+2014,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),277822.45302
+2014,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),285545.44337
+2014,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),258611.87522999995
+2014,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,157868.89235
+2014,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,160118.54565999995
+2014,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,153123.76468
+2014,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,184921.16374000002
+2014,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,192064.03988000003
+2014,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,195372.14784000002
+2014,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,150205.57733999996
+2014,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,178287.91733000005
+2014,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,175244.28413999997
+2014,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,176031.81026000003
+2014,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,181260.69983
+2014,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,167552.06290999995
+2014,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,85905.84565000003
+2014,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,88411.74301
+2014,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,85523.93469
+2014,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,102753.38638
+2014,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,112807.91917
+2014,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,118518.69592000001
+2014,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,75907.43057999999
+2014,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,85199.15791000001
+2014,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,98170.11833000001
+2014,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,101790.64276
+2014,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,104284.74354000002
+2014,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,91059.81231999998
+2013,1,January,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3501512.4549999996
+2013,2,February,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3931987.2741399994
+2013,3,March,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3770208.35707
+2013,4,April,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4395241.86244
+2013,5,May,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4378936.267038
+2013,6,June,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4445802.361474
+2013,7,July,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4254161.39858
+2013,8,August,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4113637.30649
+2013,9,September,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4225166.05075
+2013,10,October,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4052591.83949
+2013,11,November,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,4062308.71397
+2013,12,December,Luzon,Luzon,Philippines,LUZON,Grid Total,1,Top Level,3975742.6753400005
+2013,1,January,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2516730.886
+2013,2,February,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2916556.3509299997
+2013,3,March,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2768339.0409999997
+2013,4,April,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3196014.798
+2013,5,May,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3217538.574682
+2013,6,June,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3246345.61504
+2013,7,July,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3129447.661
+2013,8,August,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3016367.368
+2013,9,September,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3108184.6062600003
+2013,10,October,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,3005214.77136
+2013,11,November,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2999107.5704
+2013,12,December,Luzon,Luzon,Philippines,NCR,Metropolitan Area,2,LUZON,2919262.87044
+2013,1,January,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,984781.5689999998
+2013,2,February,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1015430.9232099999
+2013,3,March,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1001869.31607
+2013,4,April,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1199227.06444
+2013,5,May,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1161397.6923559997
+2013,6,June,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1199456.746434
+2013,7,July,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1124713.73758
+2013,8,August,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1097269.93849
+2013,9,September,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1116981.4444900001
+2013,10,October,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1047377.06813
+2013,11,November,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1063201.1435699998
+2013,12,December,Luzon,Luzon,Philippines,Total Provincial (Non-Meralco),Provincial Total,2,LUZON,1056479.8049
+2013,1,January,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),747435.0469999998
+2013,2,February,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),769077.47942
+2013,3,March,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),764942.7264599999
+2013,4,April,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),912848.85702
+2013,5,May,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),879158.4754509998
+2013,6,June,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),914248.6500940002
+2013,7,July,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),859923.22679
+2013,8,August,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),826099.68952
+2013,9,September,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),845232.1933800001
+2013,10,October,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),779403.8400399999
+2013,11,November,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),800791.4678499999
+2013,12,December,Luzon,Luzon,Philippines,North Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),796998.82597
+2013,1,January,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,64731.64400000001
+2013,2,February,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,67208.41431000002
+2013,3,March,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,72582.56911999999
+2013,4,April,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,89031.88405000001
+2013,5,May,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,85931.82502300001
+2013,6,June,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,88879.19447
+2013,7,July,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,85941.33025
+2013,8,August,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,87836.7486
+2013,9,September,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,87346.25786
+2013,10,October,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,84393.44280999998
+2013,11,November,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,85980.20946
+2013,12,December,Luzon,Luzon,Philippines,CAR (Cordillera Administrative Region),Administrative Region,4,North Luzon,85205.67222000001
+2013,1,January,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,156852.529
+2013,2,February,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,158990.87789
+2013,3,March,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,159615.97129000002
+2013,4,April,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,191306.64690999998
+2013,5,May,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,182361.59015
+2013,6,June,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,187238.20251000003
+2013,7,July,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,173917.59573
+2013,8,August,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,165331.36624
+2013,9,September,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,166774.39132999998
+2013,10,October,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,155617.70942000003
+2013,11,November,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,161938.98719
+2013,12,December,Luzon,Luzon,Philippines,REGION 1 (Ilocos Region),Administrative Region,4,North Luzon,157720.35969
+2013,1,January,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,65524.589
+2013,2,February,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,68768.97701
+2013,3,March,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,70407.67201000001
+2013,4,April,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,87967.44997999999
+2013,5,May,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,84063.863094
+2013,6,June,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,94601.96502
+2013,7,July,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,88113.85757
+2013,8,August,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,84319.1816
+2013,9,September,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,84412.96760999999
+2013,10,October,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,79473.98711
+2013,11,November,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,68745.45455999998
+2013,12,December,Luzon,Luzon,Philippines,REGION 2 (Cagayan Valley),Administrative Region,4,North Luzon,66416.52726999999
+2013,1,January,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,460326.28499999986
+2013,2,February,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,474109.21021
+2013,3,March,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,462336.5140399999
+2013,4,April,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,544542.87608
+2013,5,May,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,526801.1971839998
+2013,6,June,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,543529.2880940001
+2013,7,July,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,511950.44323999994
+2013,8,August,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,488612.39308000007
+2013,9,September,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,506698.57658000005
+2013,10,October,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,459918.7006999999
+2013,11,November,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,484126.8166399999
+2013,12,December,Luzon,Luzon,Philippines,REGION 3 (Central Luzon),Administrative Region,4,North Luzon,487656.26679
+2013,1,January,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),237346.522
+2013,2,February,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),246353.44378999996
+2013,3,March,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),236926.58960999997
+2013,4,April,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),286378.20742000005
+2013,5,May,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),282239.21690500004
+2013,6,June,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),285208.09634
+2013,7,July,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),264790.51079
+2013,8,August,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),271170.24897
+2013,9,September,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),271749.25111000007
+2013,10,October,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),267973.22809000005
+2013,11,November,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),262409.67572
+2013,12,December,Luzon,Luzon,Philippines,South Luzon,Sub-Grid Total,3,Total Provincial (Non-Meralco),259480.97893000004
+2013,1,January,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,151966.99500000002
+2013,2,February,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,161133.81546999997
+2013,3,March,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,154029.56296999994
+2013,4,April,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,183446.03235000002
+2013,5,May,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,175484.48406100002
+2013,6,June,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,178398.44311
+2013,7,July,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,166536.56624
+2013,8,August,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,173197.44895000002
+2013,9,September,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,169238.35949000003
+2013,10,October,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,170703.63743000003
+2013,11,November,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,167427.42960000003
+2013,12,December,Luzon,Luzon,Philippines,REGION IV-A (CALABARZON),Administrative Region,4,South Luzon,166994.41287000003
+2013,1,January,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,85379.52699999999
+2013,2,February,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,85219.62831999999
+2013,3,March,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,82897.02664000001
+2013,4,April,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,102932.17507000001
+2013,5,May,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,106754.732844
+2013,6,June,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,106809.65323
+2013,7,July,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,98253.94454999999
+2013,8,August,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,97972.80002000001
+2013,9,September,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,102510.89162000001
+2013,10,October,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,97269.59066
+2013,11,November,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,94982.24611999998
+2013,12,December,Luzon,Luzon,Philippines,REGION V (BICOL REGION),Administrative Region,4,South Luzon,92486.56606000001

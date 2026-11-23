@@ -1,0 +1,1 @@
+record_id,date,plant_id,plant_name,generation_company,province,technology,actual_generation_mwh,average_generation_mw,peak_generation_mw,available_capacity_mw,dependable_capacity_mw,data_source,source_url,retrieval_timestamp,verification_status,is_sample_record

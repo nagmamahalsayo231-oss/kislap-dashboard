@@ -1,0 +1,681 @@
+Year,Grid,Island_Group,Country,Capacity_Type,Grid_Connection,Technology,Capacity_MW
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3769.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3769.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3769.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3769.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3783.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3783.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3849.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3849.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,3879.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,4531.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,4531.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,4671.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,4812.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,5294.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,5625.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,6264.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,6929.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,7280.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,8005.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,8748.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,8792.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,9392.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Coal,9392.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2514.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2514.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2404.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2333.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2363.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2100.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,1984.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,1984.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,1757.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,1778.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2020.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2033.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2133.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2133.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2518.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2612.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2585.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2642.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2379.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2357.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2354.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2054.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Oil Based,2054.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2763.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2763.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2763.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2763.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2834.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2831.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2831.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2861.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2861.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2861.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2861.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2861.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,2861.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3430.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3446.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3452.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3452.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3452.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3452.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3731.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3731.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,3731.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Natural Gas,5051.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),2765.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3115.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3192.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3226.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3194.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3199.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3199.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3287.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3242.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3358.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3378.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3649.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),3863.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4120.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4156.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4222.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4320.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4466.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4721.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),4909.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),5006.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),6055.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Renewable Energy (RE),6847.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,907.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,907.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,954.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,954.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,886.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,886.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,886.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,899.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,751.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,824.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,844.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,844.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,844.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,843.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,843.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,871.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,865.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,865.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,865.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,865.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,865.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,865.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Geothermal,939.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,1858.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2208.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2213.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2247.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2284.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2281.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2280.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2346.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2440.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2462.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2462.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2471.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2528.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2537.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2527.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2547.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2593.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2593.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2567.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2542.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2548.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2558.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Hydro,2564.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,0.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,0.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,0.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,0.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,0.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,0.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,1.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,9.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,17.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,38.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,38.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,50.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,83.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,95.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,87.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,106.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,164.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,195.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,195.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,206.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,175.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,175.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Biomass,174.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,0.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,70.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,307.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,362.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,362.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,362.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,460.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,757.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,959.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,1082.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,2121.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Solar,2758.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,0.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,0.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,25.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,25.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,25.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,33.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,33.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,33.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,33.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,33.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,33.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,283.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,353.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,337.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Wind,412.0
+2003,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,11812.0
+2004,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,12162.0
+2005,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,12128.0
+2006,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,12092.0
+2007,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,12174.0
+2008,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,11913.0
+2009,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,11863.0
+2010,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,11981.0
+2011,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,11739.0
+2012,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,12528.0
+2013,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,12790.0
+2014,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,13213.0
+2015,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,13668.0
+2016,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,14977.0
+2017,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,15743.0
+2018,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,16549.0
+2019,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,17286.0
+2020,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,17840.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,18557.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,19744.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,19883.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,21232.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On-Grid,Total Capacity,23344.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3551.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3551.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3287.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3287.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3112.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3056.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3450.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3531.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,3664.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,4219.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,4219.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,4391.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,4512.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,4970.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,5404.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,5970.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,6520.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,6855.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,7523.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,8170.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,8061.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,8589.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Coal,8589.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,2236.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,2236.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,2059.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1928.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1713.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1742.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1617.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1586.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1633.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1586.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1736.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1507.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1585.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1655.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1977.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1715.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1739.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1748.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1436.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1639.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1648.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1648.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Oil Based,1566.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2703.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2703.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2703.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2703.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2703.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2562.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2700.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2756.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2770.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2759.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2759.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2759.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2759.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3291.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3291.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3286.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3286.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3286.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3286.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,2081.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3281.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,3281.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Natural Gas,4543.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2031.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2381.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2547.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2548.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2783.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2507.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2464.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2626.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2757.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2785.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2805.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),2965.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),3322.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),3684.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),3758.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),4002.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),4053.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),4121.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),4296.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),4429.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),4488.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),5252.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Renewable Energy (RE),5642.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,604.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,604.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,727.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,726.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,714.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,439.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,431.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,500.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,587.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,587.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,607.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,692.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,691.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,777.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,782.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,805.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,824.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,769.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,769.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,769.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,714.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,714.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Geothermal,725.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,1428.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,1778.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,1811.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,1813.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2059.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2035.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,1999.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2101.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2124.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2147.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2147.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2131.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2224.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2323.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2351.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2475.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2498.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2499.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2473.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2416.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2422.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2382.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Hydro,2220.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,0.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,0.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,0.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,0.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,0.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,0.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,1.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,5.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,13.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,34.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,34.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,39.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,60.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,71.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,66.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,84.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,105.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,131.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,131.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,141.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,145.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,145.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Biomass,145.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,0.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,54.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,220.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,265.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,301.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,289.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,369.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,586.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,767.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,870.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,1674.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Solar,2148.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,0.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,0.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,9.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,9.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,9.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,33.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,33.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,20.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,33.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,17.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,17.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,103.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,293.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,293.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,293.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,337.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,337.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,353.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,337.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,337.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,337.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,337.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Wind,404.0
+2003,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10521.0
+2004,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10871.0
+2005,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10596.0
+2006,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10466.0
+2007,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10311.0
+2008,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,9868.0
+2009,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10230.0
+2010,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10498.0
+2011,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,10824.0
+2012,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,11349.0
+2013,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,11519.0
+2014,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,11622.0
+2015,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,12179.0
+2016,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,13600.0
+2017,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,14430.0
+2018,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,14973.0
+2019,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,15598.0
+2020,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,16010.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,16541.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,16320.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,17478.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,18770.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On-Grid,Total Capacity,20340.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Coal,15.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Coal,15.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Coal,15.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Coal,30.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Coal,30.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Oil Based,442.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Oil Based,444.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Oil Based,453.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Oil Based,514.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Oil Based,588.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Natural Gas,0.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Natural Gas,0.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Natural Gas,0.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Natural Gas,0.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Natural Gas,0.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Renewable Energy (RE),52.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Renewable Energy (RE),57.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Renewable Energy (RE),57.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Renewable Energy (RE),61.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Renewable Energy (RE),66.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Geothermal,0.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Geothermal,0.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Geothermal,0.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Geothermal,0.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Geothermal,0.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Hydro,28.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Hydro,30.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Hydro,30.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Hydro,30.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Hydro,30.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Biomass,0.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Biomass,0.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Biomass,0.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Biomass,0.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Biomass,0.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Solar,7.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Solar,10.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Solar,10.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Solar,14.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Solar,20.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Wind,16.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Wind,17.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Wind,17.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Wind,17.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Wind,17.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Total Capacity,509.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Total Capacity,516.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Total Capacity,524.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Total Capacity,605.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,Total Capacity,684.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,BESS,1.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,BESS,1.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,BESS,1.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,BESS,4.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,Off-Grid,BESS,12.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Coal,14.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Coal,13.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Coal,13.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Coal,27.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Coal,27.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Oil Based,333.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Oil Based,353.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Oil Based,351.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Oil Based,394.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Oil Based,459.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Natural Gas,0.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Natural Gas,0.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Natural Gas,0.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Natural Gas,0.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Natural Gas,0.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Renewable Energy (RE),50.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Renewable Energy (RE),52.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Renewable Energy (RE),53.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Renewable Energy (RE),55.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Renewable Energy (RE),59.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Geothermal,0.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Geothermal,0.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Geothermal,0.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Geothermal,0.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Geothermal,0.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Hydro,27.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Hydro,28.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Hydro,28.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Hydro,27.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Hydro,27.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Biomass,0.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Biomass,0.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Biomass,0.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Biomass,0.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Biomass,0.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Solar,7.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Solar,8.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Solar,9.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Solar,12.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Solar,16.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Wind,16.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Wind,16.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Wind,16.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Wind,16.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Wind,16.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Total Capacity,396.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Total Capacity,419.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Total Capacity,417.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Total Capacity,476.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,Total Capacity,544.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,BESS,1.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,BESS,1.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,BESS,1.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,BESS,4.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,Off-Grid,BESS,11.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Coal,8020.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Coal,8763.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Coal,8807.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Coal,9422.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Coal,9422.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Oil Based,2822.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Oil Based,2801.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Oil Based,2807.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Oil Based,2568.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Oil Based,2642.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Natural Gas,3452.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Natural Gas,3731.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Natural Gas,3731.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Natural Gas,3731.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Natural Gas,5051.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Renewable Energy (RE),4773.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Renewable Energy (RE),4965.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Renewable Energy (RE),5063.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Renewable Energy (RE),6116.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Renewable Energy (RE),6914.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Geothermal,865.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Geothermal,865.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Geothermal,865.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Geothermal,865.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Geothermal,939.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Hydro,2595.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Hydro,2572.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Hydro,2578.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Hydro,2588.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Hydro,2594.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Biomass,195.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Biomass,206.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Biomass,175.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Biomass,175.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Biomass,174.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Solar,765.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Solar,969.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Solar,1092.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Solar,2135.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Solar,2778.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Wind,353.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Wind,353.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Wind,353.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Wind,353.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Wind,428.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Total Capacity,19067.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Total Capacity,20260.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Total Capacity,20407.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Total Capacity,21837.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,Total Capacity,24028.0
+2021,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,BESS,11.0
+2022,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,BESS,73.0
+2023,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,BESS,259.0
+2024,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,BESS,367.0
+2025,Luzon,Luzon,Philippines,Installed Capacity,On+Off Grid Total,BESS,513.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Coal,7536.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Coal,8183.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Coal,8074.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Coal,8615.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Coal,8615.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Oil Based,1769.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Oil Based,1993.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Oil Based,1999.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Oil Based,2042.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Oil Based,2025.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Natural Gas,3286.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Natural Gas,2081.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Natural Gas,3281.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Natural Gas,3281.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Natural Gas,4543.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Renewable Energy (RE),4346.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Renewable Energy (RE),4482.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Renewable Energy (RE),4541.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Renewable Energy (RE),5307.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Renewable Energy (RE),5701.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Geothermal,769.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Geothermal,769.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Geothermal,714.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Geothermal,714.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Geothermal,725.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Hydro,2500.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Hydro,2444.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Hydro,2450.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Hydro,2409.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Hydro,2247.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Biomass,131.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Biomass,141.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Biomass,145.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Biomass,145.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Biomass,145.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Solar,593.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Solar,775.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Solar,879.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Solar,1686.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Solar,2164.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Wind,353.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Wind,353.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Wind,353.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Wind,353.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Wind,420.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Total Capacity,16937.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Total Capacity,16739.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Total Capacity,17895.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Total Capacity,19246.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,Total Capacity,20885.0
+2021,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,BESS,11.0
+2022,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,BESS,73.0
+2023,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,BESS,259.0
+2024,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,BESS,344.0
+2025,Luzon,Luzon,Philippines,Dependable Capacity,On+Off Grid Total,BESS,404.0
