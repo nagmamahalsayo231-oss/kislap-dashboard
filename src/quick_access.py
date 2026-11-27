@@ -604,9 +604,9 @@ def render_quick_access_dashboard():
             label_visibility="collapsed"
         )
     with s_col2:
-        btn_search = st.button("🔍 Search", use_container_width=True, key="btn_exec_search")
+        btn_search = st.button("Search", use_container_width=True, key="btn_exec_search", type="primary", icon=":material/search:")
     with s_col3:
-        if st.button("🔄 Clear", use_container_width=True, key="btn_reset_search"):
+        if st.button("Clear", use_container_width=True, key="btn_reset_search", type="secondary", icon=":material/close:"):
             st.session_state["quick_hub_search_input"] = ""
             st.rerun()
 

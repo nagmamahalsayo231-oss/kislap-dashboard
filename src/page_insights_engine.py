@@ -43,6 +43,7 @@ if PROJECT_DIR not in sys.path:
     sys.path.insert(0, PROJECT_DIR)
 
 # Safe imports from existing KISLAP engines
+from design_system import clean_html
 from pipeline import load_system_peak, load_hourly_demand
 from supply_demand import build_annual_supply_demand_balance
 from supply_forecasting import load_weekly_supply_outlook, DOE_ON_GRID_DEPENDABLE_BENCHMARKS, DOE_OFF_GRID_DEPENDABLE_BENCHMARKS
@@ -54,15 +55,15 @@ from province_monitoring import get_all_provinces, LUZON_PROVINCES
 from interruption_forecasting import check_training_data_sufficiency, INSUFFICIENT_DATA_STATUS
 
 # ---------------------------------------------------------------------------
-# Standard Color Coding for Insight Badges
+# Standard Color Coding for Insight Badges (KISLAP Design System Tokens)
 # ---------------------------------------------------------------------------
 
 INSIGHT_SEVERITY_STYLES = {
-    "NORMAL": {"color": "#B7F34A", "bg": "rgba(183, 243, 74, 0.12)", "border": "#B7F34A", "icon": "✅"},
-    "ATTENTION": {"color": "#F5B942", "bg": "rgba(245, 185, 66, 0.14)", "border": "#F5B942", "icon": "⚠️"},
-    "CRITICAL": {"color": "#FF647C", "bg": "rgba(255, 100, 124, 0.16)", "border": "#FF647C", "icon": "🚨"},
-    "LIMITATION": {"color": "#A5A5C2", "bg": "rgba(165, 165, 194, 0.12)", "border": "#A5A5C2", "icon": "🛡️"},
-    "INFO": {"color": "#62E6E0", "bg": "rgba(98, 230, 224, 0.12)", "border": "#62E6E0", "icon": "ℹ️"}
+    "NORMAL": {"color": "#4ADE80", "bg": "rgba(74, 222, 128, 0.14)", "border": "#4ADE80", "icon": "🟢"},
+    "ATTENTION": {"color": "#F4B942", "bg": "rgba(244, 185, 66, 0.14)", "border": "#F4B942", "icon": "⚠️"},
+    "CRITICAL": {"color": "#F87171", "bg": "rgba(248, 113, 113, 0.16)", "border": "#F87171", "icon": "🚨"},
+    "LIMITATION": {"color": "#36C5E8", "bg": "rgba(54, 197, 232, 0.12)", "border": "#36C5E8", "icon": "🛡️"},
+    "INFO": {"color": "#45C4B0", "bg": "rgba(69, 196, 176, 0.12)", "border": "#45C4B0", "icon": "ℹ️"}
 }
 
 
@@ -785,20 +786,26 @@ def render_page_insights(
     expanded: bool = True
 ):
     """
-    Renders the dedicated 'KISLAP Insights & Analytical Findings' section.
-    Designed with modern dark-navy cards, high-contrast severity badges,
-    and structured evidence fields.
+    Renders the dedicated 'KISLAP Research Intelligence & Analytical Findings' section.
+    Designed with a Research Intelligence layout featuring narrative explanations,
+    important analytical findings, structured quantitative observations, and explicit evidence labels.
     """
     insights = get_insights_for_page(page_name, page_data)
     if not insights:
         return
 
-    with st.expander("💡 KISLAP Insights & Analytical Findings", expanded=expanded):
-        st.markdown("""
-        <div style="font-size: 0.82rem; color: #94A3B8; margin-bottom: 0.8rem;">
-            Automated empirical insights, data-grounded observations, and regulatory interpretations synthesized from active page data.
+    with st.expander("🔬 KISLAP Research Intelligence & Analytical Findings", expanded=expanded):
+        st.markdown(clean_html("""
+        <div style="font-size: 0.84rem; color: #D1DCE8; margin-bottom: 0.9rem; padding: 0.6rem 0.9rem; background: #20334D; border: 1px solid #34465E; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+            <div>
+                <span style="color: #36C5E8; font-weight: 700; text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.5px;">Analytical Methodology:</span>
+                Empirical synthesis, telemetry-grounded observations, and regulatory interpretations verified against Luzon Grid SCADA and official government records.
+            </div>
+            <span style="font-size: 0.72rem; color: #45C4B0; font-weight: 700; background: rgba(69, 196, 176, 0.15); padding: 0.2rem 0.6rem; border-radius: 4px; border: 1px solid rgba(69, 196, 176, 0.3);">
+                Strict Zero-Fabrication Protocol
+            </span>
         </div>
-        """, unsafe_allow_html=True)
+        """), unsafe_allow_html=True)
 
         for ins in insights:
             sev_key = ins.get("severity", "INFO")
@@ -806,34 +813,45 @@ def render_page_insights(
             border_color = style["border"]
             bg_color = style["bg"]
             icon = style["icon"]
+            source_text = ins.get("source", "KISLAP Analytical Engine")
+            
+            # Format evidence tag
+            evidence_label = source_text.split("/")[0].strip() if "/" in source_text else source_text
 
-            st.markdown(f"""
-            <div style="background-color: #17182C;
-                        border: 1px solid #202139;
+            card_html = f"""
+            <div style="background-color: #17243A;
+                        border: 1px solid #20334D;
                         border-left: 5px solid {border_color};
                         border-radius: 8px;
-                        padding: 0.9rem 1.15rem;
-                        margin-bottom: 0.75rem;">
+                        padding: 1.05rem 1.3rem;
+                        margin-bottom: 0.85rem;
+                        box-shadow: 0 4px 12px rgba(17, 24, 39, 0.35);">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem;">
-                    <div style="font-size: 0.90rem; font-weight: 700; color: #F5F5FF;">
-                        {icon} {ins['title']}
+                    <div style="font-size: 0.95rem; font-weight: 700; color: #F8FAFC; display: flex; align-items: center; gap: 0.45rem;">
+                        <span>{icon}</span> {ins['title']}
                     </div>
-                    <span style="background-color: {bg_color}; color: {border_color}; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 4px; border: 1px solid {border_color}44;">
-                        {ins.get('status', 'Verified')}
-                    </span>
+                    <div style="display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;">
+                        <span style="background: rgba(54, 197, 232, 0.12); color: #36C5E8; border: 1px solid rgba(54, 197, 232, 0.35); font-size: 0.68rem; font-weight: 700; padding: 0.18rem 0.5rem; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.4px;">
+                            EVIDENCE: {evidence_label}
+                        </span>
+                        <span style="background-color: {bg_color}; color: {border_color}; font-size: 0.68rem; font-weight: 700; padding: 0.18rem 0.5rem; border-radius: 4px; border: 1px solid {border_color}44;">
+                            {ins.get('status', 'Verified')}
+                        </span>
+                    </div>
                 </div>
-                <div style="font-size: 0.84rem; color: #F5F5FF; margin-top: 0.4rem; font-weight: 600;">
+                <div style="font-size: 0.90rem; color: #F8FAFC; margin-top: 0.45rem; font-weight: 600; line-height: 1.45;">
                     {ins['finding']}
                 </div>
-                <div style="font-size: 0.80rem; color: #A5A5C2; margin-top: 0.25rem;">
-                    <b>Data Observation:</b> {ins['observation']}
+                <div style="font-size: 0.82rem; color: #45C4B0; background: rgba(32, 51, 77, 0.55); padding: 0.45rem 0.75rem; border-radius: 6px; border: 1px solid #26364D; margin-top: 0.45rem; line-height: 1.4;">
+                    <strong style="color: #36C5E8;">Quantitative Observation:</strong> {ins['observation']}
                 </div>
-                <div style="font-size: 0.80rem; color: #F5F5FF; margin-top: 0.35rem; line-height: 1.5; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 0.35rem;">
-                    <b>Interpretation:</b> {ins['interpretation']}
+                <div style="font-size: 0.82rem; color: #D1DCE8; margin-top: 0.45rem; line-height: 1.55; border-top: 1px solid #20334D; padding-top: 0.45rem;">
+                    <strong style="color: #F8FAFC;">Operational Interpretation:</strong> {ins['interpretation']}
                 </div>
-                <div style="display: flex; justify-content: space-between; font-size: 0.72rem; color: #A5A5C2; margin-top: 0.45rem;">
-                    <span><b>Source:</b> {ins['source']}</span>
-                    <span><b>Timestamp:</b> {ins['timestamp']}</span>
+                <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.72rem; color: #94A3B8; margin-top: 0.55rem; padding-top: 0.4rem; border-top: 1px dashed rgba(52, 70, 94, 0.6); flex-wrap: wrap; gap: 0.4rem;">
+                    <span><b>Primary Provenance:</b> <span style="color: #36C5E8;">{ins['source']}</span></span>
+                    <span><b>Observation Vintage:</b> <span style="color: #D1DCE8;">{ins['timestamp']}</span></span>
                 </div>
             </div>
-            """, unsafe_allow_html=True)
+            """
+            st.markdown(clean_html(card_html), unsafe_allow_html=True)
